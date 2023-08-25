@@ -1,0 +1,1 @@
+TheReview é uma plataforma online que busca entregar aos consumidores opiniões e experiências sobre os principais produtos de tecnologia do mercado. Contando com testadores contratados e área de comentários para os clientes.
